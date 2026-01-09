@@ -1,0 +1,13 @@
+{
+  "emission_free_exempt_until_date": "2031-06-30",
+  "emission_free_exempt_under_4_25t": true,
+  "crafts_exception_under_7_5t": true,
+  "rates_eur_per_km": {
+    "1": 0.12,
+    "2": 0.16,
+    "3": 0.19,
+    "4": 0.22,
+    "5": 0.25,
+    "default": 0.19
+  }
+}

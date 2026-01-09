@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gps_tracking",
+    "name": "GPS Tracking",
+    "cost_eur": 1200,
+    "effect": "Reduces ETA uncertainty."
+  },
+  {
+    "id": "edi_orders",
+    "name": "EDI Orders",
+    "cost_eur": 1800,
+    "effect": "Increases jobs per day."
+  },
+  {
+    "id": "smart_rerouting",
+    "name": "Smart Rerouting",
+    "cost_eur": 2200,
+    "effect": "Reduces delay penalties."
+  },
+  {
+    "id": "maintenance_diagnostics",
+    "name": "Maintenance Diagnostics",
+    "cost_eur": 1600,
+    "effect": "Reduces breakdown chance."
+  }
+]
