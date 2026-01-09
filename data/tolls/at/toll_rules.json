@@ -1,0 +1,6 @@
+{
+  "system": "GO-like toll",
+  "effective_date": "2024-01-01",
+  "placeholder_rate_eur_per_km": 0.18,
+  "notes": "Distance + axle + emission/CO2 dependent (simplified placeholder)."
+}

@@ -1,0 +1,6 @@
+{
+  "system": "e-toll placeholder",
+  "effective_date": "2021-01-01",
+  "placeholder_rate_eur_per_km": 0.13,
+  "notes": "Placeholder for Polish e-toll style system."
+}

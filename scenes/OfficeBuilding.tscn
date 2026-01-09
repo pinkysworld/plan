@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/OfficeBuilding.gd" id=1]
+
+[node name="OfficeBuilding" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource(1)
+
+[node name="Title" type="Label" parent="."]
+anchor_right = 1.0
+position = Vector2(20, 100)
+text = "Office Building"
+
+[node name="Rooms" type="GridContainer" parent="."]
+anchor_right = 0.0
+anchor_bottom = 0.0
+position = Vector2(20, 140)
+columns = 2
+
+[node name="Lobby" type="Button" parent="Rooms"]
+text = "Lobby"
+
+[node name="Dispatch" type="Button" parent="Rooms"]
+text = "Dispatch"
+
+[node name="Fleet" type="Button" parent="Rooms"]
+text = "Fleet"
+
+[node name="Accounting" type="Button" parent="Rooms"]
+text = "Accounting"
+
+[node name="IT" type="Button" parent="Rooms"]
+text = "IT & Telematics"
+
+[node name="Meeting" type="Button" parent="Rooms"]
+text = "Meeting"
+
+[node name="Home" type="Button" parent="Rooms"]
+text = "Home"
+
+[node name="Regulations" type="Button" parent="Rooms"]
+text = "Regulations"
+
+[connection signal="pressed" from="Rooms/Lobby" to="." method="_on_room_button_pressed" binds=["LobbyRoom"]]
+[connection signal="pressed" from="Rooms/Dispatch" to="." method="_on_room_button_pressed" binds=["DispatchRoom"]]
+[connection signal="pressed" from="Rooms/Fleet" to="." method="_on_room_button_pressed" binds=["FleetRoom"]]
+[connection signal="pressed" from="Rooms/Accounting" to="." method="_on_room_button_pressed" binds=["AccountingRoom"]]
+[connection signal="pressed" from="Rooms/IT" to="." method="_on_room_button_pressed" binds=["ITTelematicsRoom"]]
+[connection signal="pressed" from="Rooms/Meeting" to="." method="_on_room_button_pressed" binds=["MeetingRoom"]]
+[connection signal="pressed" from="Rooms/Home" to="." method="_on_room_button_pressed" binds=["HomeRoom"]]
+[connection signal="pressed" from="Rooms/Regulations" to="." method="_on_room_button_pressed" binds=["RegulationsRoom"]]
